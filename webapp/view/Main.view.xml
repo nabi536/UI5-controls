@@ -4,13 +4,13 @@
     <Page id="page" title="My world">
     <content>
     <VBox id="_IDGenVBox1">
+
     <Text id="_IDGenText1" text=" Nabi Saheb" level="H1" /> 
     <Text id="_IDGenText2" text="CSE" class="sapUiSmallMarginTop" /> 
     <Text id="_IDGenText" text="Hi my name is inaganty nabi saheb i am from CSE branch from chalapathi institute of engineering and technology now i was perepaing a project on production plannong to that i was preparing to make project for my carrier purpose and also for job." wrapping="true" class="sapUiSmallMarginTop" />
     <Text id="_IDGenText3" text=" Nabi Saheb" level="H2" class="sapUiSmallMarginTop" /> 
     <Text id="_IDGenText4" text="CSE" class="sapUiSmallMarginTop" /> 
     <Text id="_IDGenText5" text="Hi my name is inaganty nabi saheb i am from CSE branch from chalapathi institute of engineering and technology now i was perepaing a project on production plannong to that i was preparing to make project for my carrier purpose and also for job." wrapping="true" class="sapUiSmallMarginTop" /> 
-    
     
     
     </VBox>
